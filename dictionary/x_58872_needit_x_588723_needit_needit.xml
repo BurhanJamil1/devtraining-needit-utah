@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="a6c458fac3313210d5ae341d0501319e" extends="task" label="NeedIt" max_length="40" name="x_58872_needit_x_588723_needit_needit" type="collection">
+        <element choice="3" label="Request type" max_length="40" name="request_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Human Resource" sequence="200" value="HR"/>
+                <element inactive_on_update="false" label="Legal" sequence="300" value="legal"/>
+                <element inactive_on_update="false" label="-- New choice --" value="-- New choice --"/>
+                <element inactive_on_update="false" label="Facilities" sequence="100" value="facilities"/>
+            </choice>
+        </element>
+        <element label="requested for" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <element choice="3" label="What needed" max_length="40" name="what_needed" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Human Resource 1" value="hr1"/>
+                <element inactive_on_update="false" label="Human Resource 2" value="hr2"/>
+            </choice>
+        </element>
+    </element>
+</database>
